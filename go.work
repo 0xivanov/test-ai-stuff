@@ -1,0 +1,12 @@
+go 1.24
+
+use (
+	./pkg/config
+	./pkg/ethereum
+	./pkg/solana
+	./pkg/storage
+	./services/history
+	./services/monitor
+	./services/signer
+	./services/submitter
+)
